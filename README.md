@@ -21,5 +21,3 @@ python -m pip install requests
 python proj2_client_final.py --student-id YOUR_STUDENT_ID            # Week 1: small bandwidth changes
 python proj2_client_final.py --student-id YOUR_STUDENT_ID --week 2   # Week 2: large bandwidth changes
 ```
-
-The `Algorithm` class is my work. The HTTP client code was provided by the course.
